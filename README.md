@@ -11,22 +11,22 @@ Rangkaian seri adalah salah satu rangkaian dasar dalam Teknik Elektro. Resistor 
 Perhitungan manual masih mudah untuk dua atau tiga resistor. Jika jumlahnya banyak, prosesnya berulang dan rawan salah hitung. Program ini membuat perhitungan tersebut otomatis dengan menerapkan input data, array, perulangan for, dan operasi aritmetika.
 
 Dasar perhitungannya:
-
 Resistansi total = R1 + R2 + ... + Rn
 Arus = tegangan sumber / resistansi total
 Tegangan pada tiap resistor = arus × nilai resistor
-Algoritma
-Mulai.
-Masukkan jumlah resistor n.
-Siapkan array r berukuran n dan set total = 0.
-Set i = 0.
-Selama i < n: masukkan nilai r[i], tambahkan ke total, lalu naikkan i sebesar 1.
-Masukkan tegangan sumber v.
-Hitung arus = v / total.
-Tampilkan resistansi total dan arus rangkaian.
-Set i = 0 kembali.
-Selama i < n: tampilkan arus × r[i], lalu naikkan i sebesar 1.
-Selesai.
+
+a. Algoritma
+1. Mulai.
+2. Masukkan jumlah resistor n.
+3. Siapkan array r berukuran n dan set total = 0.
+4. Set i = 0.
+5. Selama i < n: masukkan nilai r[i], tambahkan ke total, lalu naikkan i sebesar 1.
+6. Masukkan tegangan sumber v.
+7. Hitung arus = v / total.
+8. Tampilkan resistansi total dan arus rangkaian.
+9. Set i = 0 kembali.
+10. Selama i < n: tampilkan arus × r[i], lalu naikkan i sebesar 1.
+11. Selesai.
 
 Variabel yang Digunakan
 Variabel	Tipe Data	Fungsi
@@ -38,7 +38,7 @@ i	int	Pencacah perulangan dan indeks array
 v	double	Tegangan sumber (volt)
 arus	double	Arus rangkaian (ampere)
 
-Flowchart
+b. Flowchart
 <img width="1344" height="1584" alt="image" src="https://github.com/user-attachments/assets/4826eb5e-2951-482d-b9e8-633d9bb1406b" />
 
 Studi Kasus
